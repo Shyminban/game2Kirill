@@ -75,7 +75,6 @@ public class ScreenGame implements Screen {
         if (isGameOver) {
             myGdxGame.setScreen(myGdxGame.screenRestart);
             ScreenRestart.getPoints(gamePoints);
-            bird.restartSpeed();
         }
 
         background.draw(myGdxGame.batch);

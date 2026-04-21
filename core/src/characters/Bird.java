@@ -40,9 +40,6 @@ public class Bird {
         };
     }
 
-    public void restartSpeed() {
-        speed = speed1;
-    }
 
 
     public void setY(int y) {
@@ -61,11 +58,8 @@ public class Bird {
         }
 
         if (jump) {
-            speed = speed1;
-            y += (speed + 3);
             speed += 1;
         } else {
-            y -= speed;
             speed += 1;
         }
     }
